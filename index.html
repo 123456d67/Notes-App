@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 My Notes</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search notes...">
+            </div>
+        </header>
+
+        <div class="note-form">
+            <input type="text" id="noteTitle" placeholder="Note Title" maxlength="100">
+            <textarea id="noteDescription" placeholder="Note Description" rows="4"></textarea>
+            <div class="form-actions">
+                <div class="color-picker">
+                    <button class="color-btn" data-color="#fff3cd"></button>
+                    <button class="color-btn" data-color="#d1ecf1"></button>
+                    <button class="color-btn" data-color="#d4edda"></button>
+                    <button class="color-btn" data-color="#f8d7da"></button>
+                    <button class="color-btn" data-color="#e2e3e5"></button>
+                </div>
+                <button id="addNoteBtn">Add Note</button>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <div class="notes-container" id="notesContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
